@@ -1,0 +1,50 @@
+import math
+data = input("Введите число1 знак число2 (через пробел): ")
+parts = data.split()
+if len(parts) != 3:
+    print("Ошибка: нужно ввести число, знак и число через пробел!")
+else:
+    num1 = float(parts[0])
+    sign = parts[1]
+    num2 = float(parts[2])
+    if sign == "+":
+        result = num1 + num2
+        print(f"Результат: {num1} {sign} {num2} = {result}")
+    elif sign == "-":
+        result = num1 - num2
+        print(f"Результат: {num1} {sign} {num2} = {result}")
+    elif sign == "*":
+        result = num1 * num2
+        print(f"Результат: {num1} {sign} {num2} = {result}")
+    elif sign == "/":
+        if num2 == 0:
+            print("Ошибка: деление на ноль!")
+        else:
+            result = num1 / num2
+            print(f"Результат: {num1} {sign} {num2} = {result}")
+    elif sign == "%":
+        if num2 == 0:
+            print("Ошибка: деление на ноль!")
+        else:
+            result = num1 % num2
+            print(f"Результат: {num1} {sign} {num2} = {result}")
+    elif sign == "//":
+        if num2 == 0:
+            print("Ошибка: деление на ноль!")
+        else:
+            result = num1 // num2
+            print(f"Результат: {num1} {sign} {num2} = {result}")
+    elif sign == "**":
+        result = num1 ** num2
+        print(f"Результат: {num1} {sign} {num2} = {result}")
+    elif sign == "%%":
+        result = (num2 / 100) * num1
+        print(f"Результат: {num2}% от {num1} = {result}")
+    elif sign == "/**":
+        if num1 < 0:
+            print("Ошибка: нельзя извлечь корень из отрицательного числа!")
+        else:
+            result = math.sqrt(num1)
+            print(f"Результат: квадратный корень из {num1} = {result}")
+    else:
+        print(f"Ошибка: неизвестный знак операции '{sign}'")

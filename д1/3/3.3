@@ -1,0 +1,9 @@
+text = input("Введите текст: ")
+word = input("Введите слово: ")
+words_list = text.split()
+count = words_list.count(word) 
+if count > 0:
+    print(f"Слово '{word}' найдено в тексте")
+    print(f"Количество встреч: {count}")
+else:
+    print(f"Слово '{word}' в тексте не найдено")
